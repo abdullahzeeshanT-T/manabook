@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b0d">
+  <title>Grimoire of Mana | Black Clover</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Grimoire of Mana home">
+      <span class="clover" aria-hidden="true">✦</span> GRIMOIRE <b>OF MANA</b>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#types">Mana types</a>
+      <a href="#grimoire">Get a grimoire</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A BLACK CLOVER FIELD GUIDE</p>
+        <h1>Every mage has<br><span>a kind of magic.</span></h1>
+        <p class="intro">Explore familiar mana attributes, the Magic Knights who wield them, and discover which Clover Kingdom grimoire chooses you.</p>
+        <div class="hero-actions">
+          <a class="button" href="#types">OPEN THE GRIMOIRE <span aria-hidden="true">▸</span></a>
+          <a class="button secondary" href="#grimoire">GET A GRIMOIRE</a>
+        </div>
+      </div>
+
+      <div class="hero-scene" aria-label="Animated pixel-art Asta and Yuno">
+        <div class="scene-spark spark-one" aria-hidden="true">✦</div>
+        <div class="scene-spark spark-two" aria-hidden="true">✦</div>
+        <div class="pixel-person asta" role="img" aria-label="Blocky Asta with a black sword">
+          <div class="sword"></div>
+          <div class="hair"></div>
+          <div class="face"><i></i><b></b></div>
+          <div class="headband"></div>
+          <div class="cloak"></div>
+          <div class="torso"></div>
+          <div class="arm arm-left"></div>
+          <div class="arm arm-right"></div>
+          <div class="leg leg-left"></div>
+          <div class="leg leg-right"></div>
+        </div>
+        <div class="pixel-person yuno" role="img" aria-label="Blocky Yuno with a green cloak">
+          <div class="hair"></div>
+          <div class="face"><i></i><b></b></div>
+          <div class="headband"></div>
+          <div class="cloak"></div>
+          <div class="torso"></div>
+          <div class="arm arm-left"></div>
+          <div class="arm arm-right"></div>
+          <div class="leg leg-left"></div>
+          <div class="leg leg-right"></div>
+        </div>
+        <div class="scene-plinth">BLACK BULLS <span>◆</span> GOLDEN DAWN</div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">✦</div>
+    </section>
+
+    <section id="types" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">THE ELEMENTS</p>
+          <h2>Mana attributes</h2>
+        </div>
+        <p>Select any card to summon its mage and check a clip.</p>
+      </div>
+      <div id="mage-grid" class="mage-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="grimoire" class="grimoire-section">
+      <div class="grimoire-intro">
+        <p class="eyebrow">YOUR MAGIC JOURNEY BEGINS</p>
+        <h2>Get your own grimoire</h2>
+        <p>Enter your name and the grimoire tower will draw a Clover Kingdom grimoire cover, leaf count, magic attribute, and a previous bearer from the archives.</p>
+        <p class="fan-note">Fan-made randomizer. Previous-bearer pairings are imaginary and are not canon events.</p>
+      </div>
+
+      <div class="grimoire-machine">
+        <form id="grimoire-form" class="grimoire-form">
+          <label for="holder-name">Your name</label>
+          <div class="name-row">
+            <input id="holder-name" name="holderName" type="text" maxlength="28" placeholder="Enter your name" autocomplete="given-name" required>
+            <button id="reveal-btn" class="button" type="submit">REVEAL MY GRIMOIRE <span aria-hidden="true">▸</span></button>
+          </div>
+        </form>
+
+        <div id="grimoire-result" class="grimoire-result" aria-live="polite" hidden>
+          <figure class="grimoire-cover-wrap">
+            <img id="grimoire-image" class="grimoire-image" src="images/grimoire-3-leaf.jpg" alt="Clover Kingdom grimoire cover">
+            <figcaption id="leaf-count" class="leaf-count"></figcaption>
+          </figure>
+          <div class="grimoire-details">
+            <p class="eyebrow" id="result-rarity">THE TOWER HAS CHOSEN</p>
+            <h3 id="result-name"></h3>
+            <dl class="detail-list">
+              <div>
+                <dt>Grimoire</dt>
+                <dd id="result-leaves"></dd>
+              </div>
+              <div>
+                <dt>Magic attribute</dt>
+                <dd id="result-attribute"></dd>
+              </div>
+              <div>
+                <dt>Previous bearer</dt>
+                <dd id="result-previous"></dd>
+              </div>
+              <div>
+                <dt>Meaning</dt>
+                <dd id="result-meaning"></dd>
+              </div>
+            </dl>
+          </div>
+          <p class="fan-note result-note">The random previous-bearer pairing is part of this fan-made feature, not official grimoire history.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <p class="eyebrow">A NOTE ON MANA</p>
+      <h2>Magic begins with mana.</h2>
+      <p>Most mages are born with an affinity for one attribute, such as fire, water, or wind. Their grimoires help them develop and record new spells as they grow. Asta is unusual: he has no mana and wields anti-magic through his five-leaf clover grimoire.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>GRIMOIRE OF MANA</span>
+    <span>Fan-made reference · Black Clover belongs to its creators.</span>
+  </footer>
+</body>
+</html>
